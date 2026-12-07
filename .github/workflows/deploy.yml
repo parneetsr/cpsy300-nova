@@ -14,7 +14,7 @@ permissions:
 env:
   ACR_NAME: cpsy300novacr
   RESOURCE_GROUP: cpsy300-nova-rg
-  CONTAINERAPP: cpsy300-nova-app
+  CONTAINERAPP: cpsy300-nova-standard-app
 
 jobs:
   build-and-deploy:
